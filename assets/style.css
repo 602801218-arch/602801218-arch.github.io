@@ -167,9 +167,17 @@ details[open] summary .icon-plus{transform:rotate(45deg)}
 /* Profile and contact */
 .about{display:grid;grid-template-columns:45% 1fr;gap:9%;align-items:center;border-top:1px solid var(--line)}
 .about>figure{aspect-ratio:1/1.06;max-height:745px}
-.about-text{max-width:640px}
+.about-text{max-width:640px;container-type:inline-size}
 .about-text h2,.contact h2{margin-bottom:34px}
 .about-text p+p{margin-top:20px}
+.about-text p{text-wrap:balance}
+.about-text p:first-of-type{color:var(--ivory)}
+.about-text p:last-of-type{color:var(--gold)}
+.about-text p span{display:inline-block;max-width:100%;vertical-align:top}
+@container (max-width:420px){
+ .about-text .profiles{display:grid;grid-template-columns:repeat(3,max-content);gap:2px clamp(10px,5cqi,20px)}
+ .about-text .profiles .inline-link{font-size:14px}
+}
 .profiles{gap:8px 22px;flex-wrap:wrap;margin-top:32px}
 .profiles .inline-link{gap:5px;min-height:44px;min-width:44px}
 .contact{background:#181714;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
