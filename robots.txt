@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://602801218-arch.github.io/sitemap.xml
